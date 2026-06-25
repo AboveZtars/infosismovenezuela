@@ -1,0 +1,1223 @@
+{
+  "actualizado": "2026-06-25",
+  "config": {
+    "tipos": [
+      "hospital",
+      "refugio",
+      "bomberos",
+      "policia",
+      "servicio",
+      "acopio"
+    ],
+    "regiones": [
+      "Nacional",
+      "Amazonas",
+      "Anzoátegui",
+      "Apure",
+      "Aragua",
+      "Barinas",
+      "Bolívar",
+      "Carabobo",
+      "Cojedes",
+      "Delta Amacuro",
+      "Distrito Capital",
+      "Falcón",
+      "Guárico",
+      "La Guaira",
+      "Lara",
+      "Mérida",
+      "Miranda",
+      "Monagas",
+      "Nueva Esparta",
+      "Portuguesa",
+      "Sucre",
+      "Táchira",
+      "Trujillo",
+      "Yaracuy",
+      "Zulia"
+    ]
+  },
+  "entries": [
+    {
+      "nombre": "Emergencias Generales",
+      "tipo": "servicio",
+      "telefono": [
+        "171",
+        "112",
+        "*1"
+      ],
+      "direccion": "Línea nacional — 171 (Cantv fijo), 112 (Digitel), *1 (Movilnet), 911 (Movistar)",
+      "region": "Nacional",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "Listados públicos de emergencia VE y sitios de respuesta 2026 (confirmado por 5 páginas)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Protección Civil Nacional",
+      "tipo": "servicio",
+      "telefono": [
+        "0800-7248451",
+        "166"
+      ],
+      "direccion": "Línea nacional (0800-PCIVIL1); 166 código corto",
+      "region": "Nacional",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); listados públicos de emergencia VE (vigente 2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Rescate Humboldt (Recomendado)",
+      "tipo": "servicio",
+      "telefono": "0414-3056868",
+      "direccion": "Caracas — rescate de montaña (sede: Museo del Transporte, El Ávila)",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) y terremotove.netlify.app (2026) — dos fuentes comunitarias coinciden en este número. Nº alternativo de directorios (puede estar desactualizado).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 237.55.72"
+      ]
+    },
+    {
+      "nombre": "Grupo de Rescate Caracas (El Ávila)",
+      "tipo": "servicio",
+      "telefono": [
+        "(0212) 615.63.86",
+        "(0212) 415.46.61"
+      ],
+      "direccion": "Caracas — El Ávila",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); lapatilla.com — emergencia Caracas (23-10-2018)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Cuerpo de Emergencias Rescate y Transmisiones",
+      "tipo": "servicio",
+      "telefono": "(0212) 545.47.47",
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); lapatilla.com — emergencia Caracas (23-10-2018)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Grupo de Rescate Venezuela",
+      "tipo": "servicio",
+      "telefono": "(0212) 977.47.10",
+      "direccion": "Carretera Vieja Baruta, Terrazas del Club Hípico, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); rescatevenezuela.org; venezuelayello.com",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Tránsito y Vías",
+      "tipo": "servicio",
+      "telefono": "167",
+      "direccion": "Línea nacional de tránsito",
+      "region": "Nacional",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); listados públicos de emergencia VE (vigente 2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Vivex (Vigilancia Vías Expresas)",
+      "tipo": "servicio",
+      "telefono": [
+        "(0212) 471.60.01",
+        "(0212) 471.14.81"
+      ],
+      "direccion": "Caracas — vías expresas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); lapatilla.com — emergencia Caracas (23-10-2018)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Policía",
+      "tipo": "policia",
+      "telefono": "911",
+      "direccion": "Línea nacional de policía",
+      "region": "Nacional",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); listados públicos de emergencia VE (vigente 2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Cruz Roja",
+      "tipo": "servicio",
+      "telefono": "(0212) 571.47.13",
+      "direccion": "Hospital Carlos J. Bello, Av. Andrés Bello, San Bernardino, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) y terremotove.netlify.app (2026) — dos fuentes comunitarias coinciden en este número. Nº alternativo de otras fuentes web.",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "0424-1967784",
+        "(0212) 571.43.80"
+      ]
+    },
+    {
+      "nombre": "Brigada de Restablecimiento de Vías",
+      "tipo": "servicio",
+      "telefono": "0212-5372677",
+      "direccion": "Vías expresas de la Gran Caracas (Min. Transporte)",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); infoguia.com; Min. Transporte (mppt.gob.ve)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Bomberos de Valencia",
+      "tipo": "bomberos",
+      "telefono": "(0241) 838-7372",
+      "direccion": "Valencia",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); Bomberos de Valencia (bomberosvalencia.gob.ve)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Bomberos de Puerto Cabello",
+      "tipo": "bomberos",
+      "telefono": "(0242) 361-5321",
+      "direccion": "Puerto Cabello",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0242) 370-0358"
+      ]
+    },
+    {
+      "nombre": "Protección Civil Carabobo",
+      "tipo": "servicio",
+      "telefono": "(0241) 859-2171",
+      "direccion": "Carabobo",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); Protección Civil Carabobo (proteccioncivilcarabobo.wordpress.com)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Ciudad Hospitalaria Dr. Enrique Tejera (CHET)",
+      "tipo": "hospital",
+      "telefono": "(0241) 813-2000",
+      "direccion": "Valencia",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0241) 831-6911"
+      ]
+    },
+    {
+      "nombre": "Hospital Adolfo Prince Lara (Puerto Cabello)",
+      "tipo": "hospital",
+      "telefono": "(0242) 361-4111",
+      "direccion": "Puerto Cabello",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0242) 364-7704"
+      ]
+    },
+    {
+      "nombre": "Bomberos Metropolitanos de Caracas",
+      "tipo": "bomberos",
+      "telefono": "(0212) 545-4545",
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); lapatilla.com — emergencia Caracas",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Protección Civil Distrito Capital",
+      "tipo": "servicio",
+      "telefono": "(0212) 575-3332",
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); meridiano.net — números de emergencia Caracas",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Hospital Clínico Universitario (UCV)",
+      "tipo": "hospital",
+      "telefono": "(0212) 606-7111",
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 606-7209"
+      ]
+    },
+    {
+      "nombre": "Hospital Miguel Pérez Carreño (Oeste)",
+      "tipo": "hospital",
+      "telefono": "(0212) 472-8472",
+      "direccion": "Caracas (Oeste)",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); infoguia.com (listado como línea de emergencia)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Hospital Dr. José María Vargas (Centro)",
+      "tipo": "hospital",
+      "telefono": "(0212) 564-8521",
+      "direccion": "Caracas (Centro)",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 860-1711"
+      ]
+    },
+    {
+      "nombre": "Bomberos de La Guaira",
+      "tipo": "bomberos",
+      "telefono": [
+        "(0212) 332-7620",
+        "(0212) 331-04-45"
+      ],
+      "direccion": "La Guaira",
+      "region": "La Guaira",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "brigada48.blogspot.com; terremotovenezuela.app (2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Protección Civil La Guaira",
+      "tipo": "servicio",
+      "telefono": "(0212) 352-3212",
+      "direccion": "La Guaira",
+      "region": "La Guaira",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "0424-2075335"
+      ]
+    },
+    {
+      "nombre": "Hospital Dr. José María Vargas (La Guaira)",
+      "tipo": "hospital",
+      "telefono": "(0212) 352-6222",
+      "direccion": "La Guaira",
+      "region": "La Guaira",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 331-6555"
+      ]
+    },
+    {
+      "nombre": "Bomberos de Miranda",
+      "tipo": "bomberos",
+      "telefono": "(0212) 322-9011",
+      "direccion": "Miranda",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 322-9038"
+      ]
+    },
+    {
+      "nombre": "Protección Civil Miranda",
+      "tipo": "servicio",
+      "telefono": "(0212) 383-7849",
+      "direccion": "Miranda",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); Gobernación de Miranda (miranda.gob.ve)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Hospital Dr. Domingo Luciani (El Llanito)",
+      "tipo": "hospital",
+      "telefono": "(0212) 257-8712",
+      "direccion": "El Llanito, Miranda",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 257-5382"
+      ]
+    },
+    {
+      "nombre": "Bomberos de Aragua (Maracay)",
+      "tipo": "bomberos",
+      "telefono": "(0243) 235-0012",
+      "direccion": "Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 235-2448"
+      ]
+    },
+    {
+      "nombre": "Protección Civil Aragua",
+      "tipo": "servicio",
+      "telefono": "(0243) 247-4940",
+      "direccion": "Aragua",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 247-1778"
+      ]
+    },
+    {
+      "nombre": "Hospital Central de Maracay (HCM)",
+      "tipo": "hospital",
+      "telefono": "(0243) 241-1111",
+      "direccion": "Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 242-7087"
+      ]
+    },
+    {
+      "nombre": "Hospital Militar Coronel Elbano Paredes Vivas",
+      "tipo": "hospital",
+      "telefono": "(0243) 242-2111",
+      "direccion": "Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 237-7355"
+      ]
+    },
+    {
+      "nombre": "Bomberos de Coro",
+      "tipo": "bomberos",
+      "telefono": "(0268) 252-2522",
+      "direccion": "Coro",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de Punto Fijo",
+      "tipo": "bomberos",
+      "telefono": "(0269) 246-0422",
+      "direccion": "Punto Fijo",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0269) 245-8246"
+      ]
+    },
+    {
+      "nombre": "Protección Civil Falcón",
+      "tipo": "servicio",
+      "telefono": "(0268) 252-4443",
+      "direccion": "Coro, Falcón",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0268) 252-4449"
+      ]
+    },
+    {
+      "nombre": "Hospital Universitario Dr. Alfredo Van Grieken (Coro)",
+      "tipo": "hospital",
+      "telefono": "(0268) 251-0311",
+      "direccion": "Coro",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0268) 251-6433"
+      ]
+    },
+    {
+      "nombre": "Hospital Dr. Rafael Calles Sierra (Punto Fijo)",
+      "tipo": "hospital",
+      "telefono": "(0269) 247-8111",
+      "direccion": "Punto Fijo",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0269) 245-6633"
+      ]
+    },
+    {
+      "nombre": "Hospital General de Guacara (Dr. Miguel Malpica)",
+      "tipo": "hospital",
+      "telefono": "(0245) 571-3323",
+      "direccion": "Guacara",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0245) 581-0452"
+      ]
+    },
+    {
+      "nombre": "Hospital Simón Bolívar (Mariara)",
+      "tipo": "hospital",
+      "telefono": "(0245) 564-7892",
+      "direccion": "Mariara",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Ambulatorio Urbano Tipo III Dr. Miguel Franco",
+      "tipo": "hospital",
+      "telefono": "(0241) 835-1214",
+      "direccion": "Naguanagua",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Programa de Atención Médica Primaria (0800-BIGOTE)",
+      "tipo": "servicio",
+      "telefono": "0800-2446837",
+      "direccion": "Unidades médicas móviles (Carabobo)",
+      "region": "Carabobo",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); VTV (vtv.gob.ve); Mippci (mippci.gob.ve)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Centro Policlínico Valencia (La Viña)",
+      "tipo": "hospital",
+      "telefono": "(0241) 820-2111",
+      "direccion": "La Viña, Valencia",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0241) 820-2611"
+      ]
+    },
+    {
+      "nombre": "Clínica Guerra Méndez",
+      "tipo": "hospital",
+      "telefono": "(0241) 856-2111",
+      "direccion": "Valencia",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0241) 856-1000"
+      ]
+    },
+    {
+      "nombre": "Centro Médico Dr. Rafael Guerra Méndez",
+      "tipo": "hospital",
+      "telefono": "(0241) 850-1411",
+      "direccion": "Valencia",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0241) 856-1000"
+      ]
+    },
+    {
+      "nombre": "Clínica Metropolitana del Norte",
+      "tipo": "hospital",
+      "telefono": "(0241) 824-3411",
+      "direccion": "Valencia",
+      "region": "Carabobo",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0241) 700-7000"
+      ]
+    },
+    {
+      "nombre": "Hospital Dr. Jesús Yerena (Lídice)",
+      "tipo": "hospital",
+      "telefono": "(0212) 860-8433",
+      "direccion": "La Pastora, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 860-0646"
+      ]
+    },
+    {
+      "nombre": "Hospital General Dr. José Ignacio Baldó (El Algodonal)",
+      "tipo": "hospital",
+      "telefono": "(0212) 472-3533",
+      "direccion": "Antímano, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 472-7797"
+      ]
+    },
+    {
+      "nombre": "Maternidad Concepción Palacios",
+      "tipo": "hospital",
+      "telefono": "(0212) 451-8511",
+      "direccion": "Av. San Martín, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 451-8419"
+      ]
+    },
+    {
+      "nombre": "Hospital de Niños Dr. J.M. de los Ríos",
+      "tipo": "hospital",
+      "telefono": "(0212) 574-3511",
+      "direccion": "San Bernardino, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); infoguia.com",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Hospital de Clínicas Caracas",
+      "tipo": "hospital",
+      "telefono": "(0212) 508-6111",
+      "direccion": "San Bernardino, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); sitio oficial (clinicaracas.com)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Centro Médico de Caracas",
+      "tipo": "hospital",
+      "telefono": "(0212) 555-9111",
+      "direccion": "San Bernardino, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); infoguia.com",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Clínica Santa Sofía",
+      "tipo": "hospital",
+      "telefono": "(0212) 981-1111",
+      "direccion": "Santa Sofía, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 981-1020"
+      ]
+    },
+    {
+      "nombre": "Clínica El Ávila",
+      "tipo": "hospital",
+      "telefono": "(0212) 276-1111",
+      "direccion": "Altamira, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "X (@nachomdeo); infoguia.com",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Clínica La Floresta",
+      "tipo": "hospital",
+      "telefono": "(0212) 285-6058",
+      "direccion": "La Floresta, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0212) 209-6222"
+      ]
+    },
+    {
+      "nombre": "Hospital Dr. José María Carabaño Tosta (IVSS)",
+      "tipo": "hospital",
+      "telefono": "(0243) 232-1511",
+      "direccion": "San José, Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 236-5376"
+      ]
+    },
+    {
+      "nombre": "Hospital José Rangel (Villa de Cura)",
+      "tipo": "hospital",
+      "telefono": "(0244) 321-1211",
+      "direccion": "Villa de Cura",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Hospital Nuestra Señora de la Caridad (San Mateo)",
+      "tipo": "hospital",
+      "telefono": "(0244) 661-3222",
+      "direccion": "San Mateo",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Centro Médico Maracay",
+      "tipo": "hospital",
+      "telefono": "(0243) 232-2111",
+      "direccion": "Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 200-3700"
+      ]
+    },
+    {
+      "nombre": "Policlínica Maracay",
+      "tipo": "hospital",
+      "telefono": "(0243) 241-4111",
+      "direccion": "Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 247-2001"
+      ]
+    },
+    {
+      "nombre": "Clínica Calicanto",
+      "tipo": "hospital",
+      "telefono": "(0243) 245-1222",
+      "direccion": "Maracay",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0243) 232-7550"
+      ]
+    },
+    {
+      "nombre": "Centro Clínico La Fontana (La Victoria)",
+      "tipo": "hospital",
+      "telefono": "(0244) 322-5411",
+      "direccion": "La Victoria",
+      "region": "Aragua",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0244) 322-0618"
+      ]
+    },
+    {
+      "nombre": "Hospital Dr. Lino Arévalo (Tucacas)",
+      "tipo": "hospital",
+      "telefono": "(0259) 812-1111",
+      "direccion": "Tucacas",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Hospital Dr. Emigdio Ríos (Churuguara)",
+      "tipo": "hospital",
+      "telefono": "(0266) 211-1311",
+      "direccion": "Churuguara",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0268) 992-1795"
+      ]
+    },
+    {
+      "nombre": "Ambulatorio Urbano Tipo III de Chichiriviche",
+      "tipo": "hospital",
+      "telefono": "(0259) 815-1214",
+      "direccion": "Chichiriviche",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026).",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Clínica Guadalupe (Coro)",
+      "tipo": "hospital",
+      "telefono": "(0268) 252-4411",
+      "direccion": "Coro",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0268) 252-6311"
+      ]
+    },
+    {
+      "nombre": "Centro Médico Cardón (Punto Fijo)",
+      "tipo": "hospital",
+      "telefono": "(0269) 248-2111",
+      "direccion": "Punto Fijo",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0269) 248-3614"
+      ]
+    },
+    {
+      "nombre": "Clínica Centro Médico Coro",
+      "tipo": "hospital",
+      "telefono": "(0268) 251-2211",
+      "direccion": "Coro",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0268) 251-1255"
+      ]
+    },
+    {
+      "nombre": "Clínica Paraguaná (Punto Fijo)",
+      "tipo": "hospital",
+      "telefono": "(0269) 246-3411",
+      "direccion": "Punto Fijo",
+      "region": "Falcón",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "X (@nachomdeo) — fuente comunitaria reciente (2026). Nº alternativo de otras fuentes web (pueden estar desactualizadas).",
+      "fecha_verificacion": null,
+      "telefono_alt": [
+        "(0269) 250-9478"
+      ]
+    },
+    {
+      "nombre": "Aeroambulancias",
+      "tipo": "servicio",
+      "telefono": [
+        "(0212) 993-25-41",
+        "(0212) 992-89-80",
+        "(0212) 992-89-90",
+        "(0212) 991-79-40"
+      ],
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "desaparecidosterremotovenezuela.com; terremotovenezuela.app (sitios de respuesta 2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Rescarven (emergencias médicas)",
+      "tipo": "servicio",
+      "telefono": [
+        "(0212) 993-69-11",
+        "(0212) 993-69-91",
+        "(0212) 993-13-10",
+        "(0212) 993-33-67"
+      ],
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "desaparecidosterremotovenezuela.com; terremotovenezuela.app (sitios de respuesta 2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Servicio de Ambulancia Metropolitano",
+      "tipo": "servicio",
+      "telefono": [
+        "(0212) 545-45-45",
+        "(0212) 545-46-55",
+        "(0212) 577-92-09"
+      ],
+      "direccion": "Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": true,
+      "fuente": "desaparecidosterremotovenezuela.com; terremotovenezuela.app (sitios de respuesta 2026)",
+      "fecha_verificacion": "2026-06-25"
+    },
+    {
+      "nombre": "Bomberos de Antímano",
+      "tipo": "bomberos",
+      "telefono": "(0212) 472-20-54",
+      "direccion": "Antímano, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de Catia la Mar",
+      "tipo": "bomberos",
+      "telefono": "(0212) 351-99-66",
+      "direccion": "Catia la Mar",
+      "region": "La Guaira",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de Chacao",
+      "tipo": "bomberos",
+      "telefono": "(0212) 265-32-61",
+      "direccion": "Chacao",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos del Este (El Cafetal)",
+      "tipo": "bomberos",
+      "telefono": [
+        "(0212) 987-43-34",
+        "(0212) 985-50-60",
+        "(0212) 985-29-77"
+      ],
+      "direccion": "El Cafetal",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de Sucre",
+      "tipo": "bomberos",
+      "telefono": "(0212) 985-36-40",
+      "direccion": "Petare, Sucre",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de El Paraíso",
+      "tipo": "bomberos",
+      "telefono": "(0212) 481-09-61",
+      "direccion": "El Paraíso, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de El Valle",
+      "tipo": "bomberos",
+      "telefono": [
+        "(0212) 672-01-75",
+        "(0212) 672-06-36"
+      ],
+      "direccion": "El Valle, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de La Trinidad",
+      "tipo": "bomberos",
+      "telefono": "(0212) 943-43-61",
+      "direccion": "La Trinidad",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de La Urbina",
+      "tipo": "bomberos",
+      "telefono": "(0212) 241-66-41",
+      "direccion": "La Urbina",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de Miranda (estación)",
+      "tipo": "bomberos",
+      "telefono": "(0212) 235-69-67",
+      "direccion": "Miranda",
+      "region": "Miranda",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de Plaza Venezuela",
+      "tipo": "bomberos",
+      "telefono": [
+        "(0212) 793-00-39",
+        "(0212) 793-64-57"
+      ],
+      "direccion": "Plaza Venezuela, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Bomberos de San Bernardino",
+      "tipo": "bomberos",
+      "telefono": "(0212) 577-92-09",
+      "direccion": "San Bernardino, Caracas",
+      "region": "Distrito Capital",
+      "estado_operativo": "desconocido",
+      "verificado": false,
+      "fuente": "terremotovenezuela.app — directorio de emergencia (2026)",
+      "fecha_verificacion": null
+    },
+    {
+      "nombre": "Centro de acopio — Altamira",
+      "tipo": "acopio",
+      "direccion": "Cuarta avenida de Altamira, entre 9ª y 10ª transversal; quinta El Bejucal",
+      "region": "Miranda",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos."
+    },
+    {
+      "nombre": "Centro de acopio — C.C. La Capilla",
+      "tipo": "acopio",
+      "direccion": "Av. 19 de Abril, C.C. La Capilla, piso 1, local 21",
+      "region": "Aragua",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos."
+    },
+    {
+      "nombre": "Centro de acopio — El Viñedo",
+      "tipo": "acopio",
+      "direccion": "Av. Monseñor Adams, El Viñedo, Edificio Talislandia, mezzanina",
+      "region": "Carabobo",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos."
+    },
+    {
+      "nombre": "Centro de acopio — Iglesia La Paz (Montalbán)",
+      "tipo": "acopio",
+      "direccion": "Iglesia La Paz, Montalbán I, Municipio Libertador",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos."
+    },
+    {
+      "nombre": "Centro de acopio — Iglesia San Bernardino de Siena",
+      "tipo": "acopio",
+      "direccion": "Iglesia San Bernardino de Siena, Parroquia San Bernardino",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos."
+    },
+    {
+      "nombre": "Centro de acopio — Casa Azul (Barinas)",
+      "tipo": "acopio",
+      "direccion": "Av. Marqués del Pumar, diagonal al Hotel Comercio, Casa Azul, Barinas",
+      "region": "Barinas",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Horario: 8:00 am – 6:00 pm. Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos.",
+      "telefono": "0412-5693330"
+    },
+    {
+      "nombre": "Centro de acopio — Maracaibo",
+      "tipo": "acopio",
+      "direccion": "Calle 70 entre Av. 15-A y 15-B, #15A-39 (paralela a Nebabrica), Maracaibo",
+      "region": "Zulia",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "Operación Todos con VZLA (CON VZLA)",
+      "fecha_verificacion": null,
+      "nota": "Recibe: agua potable, alimentos no perecederos, insumos médicos, ropa y abrigos."
+    },
+    {
+      "nombre": "Centro de acopio — FCU-UCV (Plaza El Rectorado)",
+      "tipo": "acopio",
+      "direccion": "Edificio de la FCU, Plaza El Rectorado, Ciudad Universitaria (UCV)",
+      "region": "Distrito Capital",
+      "estado_operativo": "abierto",
+      "verificado": false,
+      "fuente": "FCU-UCV (@FCU_UCV, fcuucv.com)",
+      "fecha_verificacion": null,
+      "nota": "Abre 9:00 AM. Recibe: alimentos no perecederos, agua potable, insumos médicos, medicamentos, baterías."
+    }
+  ],
+  "recursos": [
+    {
+      "nombre": "Venezuela Te Busca",
+      "url": "https://venezuelatebusca.com/",
+      "descripcion": "Registro y búsqueda de personas desaparecidas"
+    },
+    {
+      "nombre": "Desaparecidos Terremoto Venezuela",
+      "url": "https://desaparecidosterremotovenezuela.com",
+      "descripcion": "Búsqueda y reporte de personas desaparecidas"
+    },
+    {
+      "nombre": "SOS Venezuela 2026",
+      "url": "http://sosvenezuela2026.com",
+      "descripcion": "Reporte de daños y coordinación comunitaria"
+    },
+    {
+      "nombre": "Terremoto Venezuela",
+      "url": "https://terremotovenezuela.app/",
+      "descripcion": "Mapa de emergencia y coordinación de rescate"
+    },
+    {
+      "nombre": "Venezuela Reporta",
+      "url": "https://venezuelareporta.org/",
+      "descripcion": "Registro comunitario de personas afectadas"
+    },
+    {
+      "nombre": "Terremoto VE — Mapa colaborativo",
+      "url": "https://terremotove.netlify.app/",
+      "descripcion": "Mapa de edificios colapsados y personas desaparecidas"
+    }
+  ]
+}

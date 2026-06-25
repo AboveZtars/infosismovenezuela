@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#b00020">
+  <meta name="description" content="Directorio comunitario de emergencia para Venezuela: teléfonos de hospitales, refugios, bomberos, policía y servicios. Funciona sin conexión.">
+  <title>Directorio de emergencia · Venezuela</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Directorio de emergencia</h1>
+    <p class="subtitle">Venezuela · información comunitaria</p>
+    <p class="aviso" role="note">
+      Información comunitaria. Verifica en fuente oficial cuando sea posible.
+      <strong>No sustituye a los canales oficiales de emergencia.</strong>
+    </p>
+    <a class="ir-recursos" href="#recursos">📄 Páginas de ayuda y búsqueda de personas</a>
+  </header>
+
+  <div class="controls">
+    <label class="field">
+      <span class="field-label">Buscar</span>
+      <input
+        type="search"
+        id="buscar"
+        inputmode="search"
+        autocomplete="off"
+        placeholder="Nombre, zona o dirección"
+        aria-label="Buscar por nombre, zona o dirección">
+    </label>
+
+    <div class="field-row">
+      <label class="field">
+        <span class="field-label">Tipo</span>
+        <select id="filtro-tipo" aria-label="Filtrar por tipo">
+          <option value="">Todos los tipos</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span class="field-label">Región</span>
+        <select id="filtro-region" aria-label="Filtrar por región">
+          <option value="">Todas las regiones</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <p class="resumen" id="resumen" aria-live="polite"></p>
+
+  <main id="resultados" aria-live="polite">
+    <p class="estado-carga">Cargando datos…</p>
+  </main>
+
+  <section class="recursos" id="recursos" hidden>
+    <h2>Páginas de ayuda</h2>
+    <p class="recursos-nota">Sitios externos para buscar personas y reportar daños tras el terremoto.</p>
+    <div id="recursos-lista"></div>
+  </section>
+
+  <footer class="site-footer">
+    <p>
+      Datos editables en <code>data.json</code>. Cada entrada muestra su fuente
+      y fecha de verificación. Última actualización del listado:
+      <span id="actualizado">—</span>.
+    </p>
+    <p class="offline-nota">
+      Una vez cargada, esta página funciona sin conexión: los números siguen
+      disponibles aunque caiga internet.
+    </p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

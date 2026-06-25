@@ -1,0 +1,21 @@
+{
+  "name": "Directorio de emergencia · Venezuela",
+  "short_name": "Emergencia VE",
+  "description": "Directorio comunitario de teléfonos de emergencia para Venezuela. Funciona sin conexión.",
+  "lang": "es",
+  "dir": "ltr",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#b00020",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
